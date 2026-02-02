@@ -32,7 +32,7 @@ The project is implemented in Python using machine learning and data analysis li
 - Dataset is split into:
   - Training set  
   - Testing set
-Dataset can be found here: https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption
+- Dataset can be found here: https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption
 
 ## Technologies Used
 
